@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/KL%20University-CGPA%209.56-6929c4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/KL%20University-CGPA%209.5-6929c4?style=for-the-badge" />
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=suchir7&style=for-the-badge&color=0f62fe&label=Profile+Views" />
 </p>
